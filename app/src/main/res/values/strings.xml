@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">ViralIA</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_create">Crear</string>
+    <string name="nav_creations">Mis Creaciones</string>
+    <string name="nav_business">Mi Negocio</string>
+    <string name="nav_subscription">Suscripción</string>
+
+    <!-- Landing Page -->
+    <string name="landing_badge">IA para Emprendedores de RD &amp; LATAM</string>
+    <string name="landing_hero_title">Crea. Publica. Crece.</string>
+    <string name="landing_hero_subtitle">Crea contenido que vende en 30 segundos con IA</string>
+    <string name="landing_cta_free">Empezar Gratis</string>
+    <string name="landing_cta_login">Ya tengo cuenta</string>
+    <string name="landing_how_title">Cómo funciona en 3 pasos</string>
+    <string name="landing_plans_title">Planes diseñados para crecer</string>
+
+    <!-- Plans -->
+    <string name="plan_free_name">Gratis</string>
+    <string name="plan_free_price">$0</string>
+    <string name="plan_free_limit">5 creaciones / mes</string>
+    <string name="plan_entrepreneur_name">Emprendedor</string>
+    <string name="plan_entrepreneur_price">$5</string>
+    <string name="plan_entrepreneur_limit">50 creaciones / mes</string>
+    <string name="plan_pro_name">Pro</string>
+    <string name="plan_pro_price">$10</string>
+    <string name="plan_pro_limit">Creaciones ilimitadas</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Hola, ¿Qué creamos hoy?</string>
+    <string name="dashboard_recent_title">Mis últimas creaciones</string>
+    <string name="dashboard_empty_creations">Aún no has creado contenido. Elige una herramienta arriba para empezar.</string>
+
+    <!-- Content Types -->
+    <string name="type_post">Crear Post</string>
+    <string name="type_reel">Guión para Reel</string>
+    <string name="type_ad">Anuncio que Vende</string>
+    <string name="type_calendar">Calendario de 7 días</string>
+
+    <!-- Actions & Labels -->
+    <string name="action_generate_ai">Generar con IA</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_copied">¡Copiado!</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Borrar</string>
+    <string name="action_save_creation">Guardar en Mis Creaciones</string>
+</resources>

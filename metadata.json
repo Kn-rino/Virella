@@ -1,0 +1,6 @@
+{
+  "name": "ViralIA",
+  "description": "Plataforma de creación de contenido con IA para emprendedores de República Dominicana y Latinoamérica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
